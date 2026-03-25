@@ -1,0 +1,64 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FitLife Tips | Home</title>
+  <meta name="description" content="FitLife Tips is a student fitness website with simple exercise, nutrition, and healthy lifestyle advice.">
+  <meta name="keywords" content="fitness tips, exercise, healthy lifestyle, workouts, nutrition">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header>
+  <h1>FitLife Tips</h1>
+  <p>Simple fitness advice for everyday health and wellbeing</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="workouts.html">Workout Tips</a>
+  <a href="nutrition.html">Nutrition Tips</a>
+  <a href="progress.html">Progress Tracker</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+  <div class="section">
+    <h2>Welcome</h2>
+    <p id="welcomeMessage">
+      FitLife Tips is a student website created for a web design assignment.
+    </p>
+    <input type="button" value="Learn More" onclick="showWelcome()">
+  </div>
+
+  <div class="section">
+    <h2>Why Fitness Matters</h2>
+    <div class="card" onmouseover="overCard(this)" onmouseout="outCard(this)">
+      <p>Regular movement can support energy, routine, and general wellbeing.</p>
+    </div>
+    <div class="card" onmouseover="overCard(this)" onmouseout="outCard(this)">
+      <p>Healthy habits are easier to follow when advice is simple and realistic.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Fitness Video Resources</h2>
+    <p>
+      Multimedia resource:
+      <a href="https://www.youtube.com/" target="_blank">Open YouTube fitness videos</a>
+    </p>
+    <p class="small-note">
+      This page uses an external multimedia resource link.
+    </p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 FitLife Tips</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

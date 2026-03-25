@@ -1,0 +1,101 @@
+contact.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FitLife Tips | Contact</title>
+  <meta name="description" content="Contact FitLife Tips and share your fitness goals using our form and location feature.">
+  <meta name="keywords" content="contact fitness website, exercise form, healthy lifestyle contact">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header>
+  <h1>FitLife Tips</h1>
+  <p>Contact us with your health and fitness goals</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="workouts.html">Workout Tips</a>
+  <a href="nutrition.html">Nutrition Tips</a>
+  <a href="progress.html">Progress Tracker</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+  <div class="section">
+    <h2>Contact Details</h2>
+    <p>
+      Email: <a href="mailto:fitlifetips@example.com">fitlifetips@example.com</a><br>
+      Phone: <a href="tel:+35315551234">+353 (0)1 555 1234</a>
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Fitness Goals Form</h2>
+
+    <form action="#">
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Your full name">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Your email address">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+
+      <label for="goal">Main Goal</label>
+      <select id="goal" name="goal">
+        <option value="fitness">General Fitness</option>
+        <option value="strength">Strength</option>
+        <option value="weightloss">Weight Loss</option>
+      </select>
+
+      <p><strong>Fitness Level</strong></p>
+      <input type="radio" id="beginner" name="level" value="beginner">
+      <label for="beginner">Beginner</label><br>
+
+      <input type="radio" id="intermediate" name="level" value="intermediate">
+      <label for="intermediate">Intermediate</label><br>
+
+      <input type="radio" id="advanced" name="level" value="advanced">
+      <label for="advanced">Advanced</label><br><br>
+
+      <p><strong>Interests</strong></p>
+      <input type="checkbox" id="cardio" name="cardio" value="cardio">
+      <label for="cardio">Cardio</label><br>
+
+      <input type="checkbox" id="strengthbox" name="strengthbox" value="strengthbox">
+      <label for="strengthbox">Strength</label><br>
+
+      <input type="checkbox" id="nutritionbox" name="nutritionbox" value="nutritionbox">
+      <label for="nutritionbox">Nutrition</label><br><br>
+
+      <label for="subject">Your Message</label>
+      <textarea id="subject" name="subject" rows="6" cols="50" placeholder="Write your message here..."></textarea>
+
+      <input type="button" value="Check Form" onclick="checkForm()">
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </form>
+
+    <p id="formMessage" class="highlight"></p>
+  </div>
+
+  <div class="section">
+    <h2>API Feature: Get Your Location</h2>
+    <p>This uses the browser Geolocation API.</p>
+    <input type="button" value="Get My Coordinates" onclick="getLocation()">
+    <p id="locationResult"></p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 FitLife Tips</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

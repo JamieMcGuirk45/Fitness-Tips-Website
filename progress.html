@@ -1,0 +1,73 @@
+progress.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FitLife Tips | Progress Tracker</title>
+  <meta name="description" content="Track weekly fitness goals with a simple progress table on FitLife Tips.">
+  <meta name="keywords" content="fitness progress, weekly exercise, fitness tracker, healthy habits">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header>
+  <h1>FitLife Tips</h1>
+  <p>Track your weekly fitness routine</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="workouts.html">Workout Tips</a>
+  <a href="nutrition.html">Nutrition Tips</a>
+  <a href="progress.html">Progress Tracker</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+  <div class="section">
+    <h2>Weekly Progress Table</h2>
+    <p>This table shows a simple example of weekly fitness tracking.</p>
+
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>Activity</th>
+        <th>Time</th>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>Walking</td>
+        <td>30 mins</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Stretching</td>
+        <td>20 mins</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Bodyweight Exercise</td>
+        <td>25 mins</td>
+      </tr>
+      <tr>
+        <td>Sunday</td>
+        <td>Cycling</td>
+        <td>40 mins</td>
+      </tr>
+    </table>
+
+    <p>
+      <input type="button" value="Show Progress Note" onclick="progressNote()">
+    </p>
+    <p id="progressMessage"></p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 FitLife Tips</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+workouts.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FitLife Tips | Workout Tips</title>
+  <meta name="description" content="Explore beginner, intermediate, and advanced workout tips on FitLife Tips.">
+  <meta name="keywords" content="workout tips, beginner exercise, fitness plan, activity">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header>
+  <h1>FitLife Tips</h1>
+  <p>Workout ideas for different fitness levels</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="workouts.html">Workout Tips</a>
+  <a href="nutrition.html">Nutrition Tips</a>
+  <a href="progress.html">Progress Tracker</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+  <div class="section">
+    <h2>Workout Levels</h2>
+
+    <div class="card" onclick="showWorkoutTip('Beginner')" onmouseover="overCard(this)" onmouseout="outCard(this)">
+      <strong>Beginner</strong>
+      <p>Walking, stretching, and short bodyweight sessions.</p>
+    </div>
+
+    <div class="card" onclick="showWorkoutTip('Intermediate')" onmouseover="overCard(this)" onmouseout="outCard(this)">
+      <strong>Intermediate</strong>
+      <p>Longer sessions with more variety and regular weekly structure.</p>
+    </div>
+
+    <div class="card" onclick="showWorkoutTip('Advanced')" onmouseover="overCard(this)" onmouseout="outCard(this)">
+      <strong>Advanced</strong>
+      <p>Higher intensity routines with strength and cardio planning.</p>
+    </div>
+
+    <p id="workoutOutput" class="highlight">Click a workout level to show a tip.</p>
+  </div>
+
+  <div class="section">
+    <h2>Useful External Resource</h2>
+    <p>
+      Visit the
+      <a href="https://www.who.int/" target="_blank">World Health Organization website</a>
+      for general health information.
+    </p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 FitLife Tips</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
